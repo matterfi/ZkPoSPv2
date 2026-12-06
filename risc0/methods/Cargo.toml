@@ -1,0 +1,18 @@
+[package]
+name    = "methods"
+version = "0.1.0"
+edition = "2021"
+
+# The risc0 toolchain has no rustdoc, so doctests cannot run.
+[lib]
+doctest = false
+
+[build-dependencies]
+risc0-build = { version = "=3.0.7" }
+
+[dependencies]
+risc0-zkvm = { version = "=3.1.0" }
+
+# One guest package; every file in guest/src/bin/ is one guest program.
+[package.metadata.risc0]
+methods = ["guest"]

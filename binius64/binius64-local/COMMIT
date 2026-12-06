@@ -1,0 +1,2 @@
+487127b4af96f5d0c0bf2c960fcd0c706ef13b11 2026-11-20
+Local changes: the query-phase security target and FRI grinding (21 files, each with a "Modified by MatterFi" line); crates/examples removed (not used here; it depended on GPL-3.0 crates). The README, ARCHITECTURE.md and .github/ of this copy still describe the upstream examples crate.

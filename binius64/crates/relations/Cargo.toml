@@ -1,0 +1,25 @@
+[package]
+name = "zkposp-binius64-relations"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "ZKPoSP derivation and signing relations as Binius64 circuits"
+
+[dependencies]
+anyhow.workspace = true
+binius-circuits.workspace = true
+binius-core.workspace = true
+binius-frontend.workspace = true
+binius-hash.workspace = true
+binius-hash-prover.workspace = true
+binius-prover.workspace = true
+binius-utils.workspace = true
+binius-verifier.workspace = true
+sha2.workspace = true
+digest.workspace = true
+rand = { workspace = true, features = ["thread_rng"] }
+zkposp-binius64-gadgets.workspace = true
+zkposp-binius64-reference.workspace = true
+
+[dev-dependencies]
+hex.workspace = true

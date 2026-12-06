@@ -1,0 +1,16 @@
+[package]
+name    = "zkposp-host"
+version = "0.1.0"
+edition = "2021"
+
+# The risc0 toolchain has no rustdoc, so doctests cannot run.
+[lib]
+doctest = false
+
+[dependencies]
+zkposp-core = { path = "../core" }
+methods     = { path = "../methods" }
+risc0-zkvm  = { version = "=3.1.0", features = ["prove"] }
+serde       = { version = "1.0", features = ["derive"] }
+bincode     = "1.3"
+hex         = "0.4"

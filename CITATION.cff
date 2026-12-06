@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ZkPoSPv2: RISC Zero and Binius64 implementations of ZKPoSP"
+type: software
+version: 2.0.0
+date-released: 2026-12-06
+repository-code: "https://github.com/matterfi/ZkPoSPv2"
+license-url: "https://github.com/matterfi/ZkPoSPv2/blob/main/LICENSE"
+authors:
+  - given-names: Vincenzo
+    family-names: Botta
+  - given-names: Michal
+    family-names: Pospieszalski
+  - given-names: Emanuele
+    family-names: Ragnoli
+  - given-names: Justus
+    family-names: Ranvier
+preferred-citation:
+  type: report
+  title: "ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets"
+  authors:
+    - given-names: Vincenzo
+      family-names: Botta
+    - given-names: Michal
+      family-names: Pospieszalski
+    - given-names: Emanuele
+      family-names: Ragnoli
+    - given-names: Justus
+      family-names: Ranvier
+  institution:
+    name: "Cryptology ePrint Archive"
+  number: "2026/1508"
+  year: 2026
+  url: "https://eprint.iacr.org/2026/1508"

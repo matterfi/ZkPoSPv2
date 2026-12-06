@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+exclude = ["binius64-local"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+# Binius64, pinned copy (commit 487127b4, 2026-11-20).
+binius-circuits = { path = "binius64-local/crates/circuits" }
+binius-core = { path = "binius64-local/crates/core" }
+binius-frontend = { path = "binius64-local/crates/frontend" }
+binius-hash = { path = "binius64-local/crates/hash" }
+binius-hash-prover = { path = "binius64-local/crates/hash-prover" }
+binius-prover = { path = "binius64-local/crates/prover", default-features = false }
+binius-verifier = { path = "binius64-local/crates/verifier" }
+binius-utils = { path = "binius64-local/crates/utils" }
+# This project.
+zkposp-binius64-reference = { path = "crates/reference" }
+zkposp-binius64-gadgets = { path = "crates/gadgets" }
+zkposp-binius64-relations = { path = "crates/relations" }
+# External.
+anyhow = "1.0.98"
+hex = "0.4"
+tiny-keccak = { version = "2.0.2", features = ["keccak", "kmac"] }
+k256 = { version = "0.13", features = ["arithmetic"] }
+curve25519-dalek = "4.1"
+sha2 = "0.10"
+# Same version as Binius64 (Output<H::LeafHash> in Setup::timing_with).
+digest = "0.11.2"
+hmac = "0.12"
+num-bigint = "0.5.1"
+rand = { version = "0.10.1", default-features = false, features = ["std", "std_rng"] }
+tracing = "0.1.38"
+
+# As in Binius64.
+[profile.release]
+lto = "thin"
+debug = true

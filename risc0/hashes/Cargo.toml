@@ -1,0 +1,17 @@
+[package]
+name = "hashes"
+version = "0.1.0"
+edition = "2021"
+
+# The risc0 toolchain has no rustdoc, so doctests cannot run.
+[lib]
+doctest = false
+
+[features]
+default = ["hash-kmac"]
+std       = []
+hash-kmac = ["tiny-keccak"]
+
+[dependencies]
+tiny-keccak = { version = "2.0", features = ["cshake"], optional = true }
+

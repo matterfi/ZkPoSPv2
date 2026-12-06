@@ -1,0 +1,41 @@
+//! QBIP32-Ed25519 hardened-only relation R_deriv^hard.
+//!
+//! Witness: the parent of the anchor and the anchor index.
+//! Inputs: a seed and a path whose anchor is the last hardened index (the
+//! parent of the anchor is derived natively), or the parent node and the
+//! indices `anchor ‖ suffix` directly.
+
+use anyhow::{Result, bail};
+
+use crate::chain::{Chain, Shape, Start, Statement, anchor_witness, anchor_witness_from_parent, prove_shape};
+use crate::common::{Proof, Setup};
+use crate::ed25519::qbip32::Qbip32Ed as S;
+
+type RefNode = <<S as crate::chain::SchemeCircuit>::Ref as zkposp_binius64_reference::Scheme>::Node;
+
+pub const SHAPE: Shape = Shape { start: Start::Parent, hardened: 1, normal: 0, qday: false };
+
+pub fn setup() -> Result<Setup<Chain<S>>> {
+	Setup::new(&SHAPE)
+}
+
+pub fn prove(s: &Setup<Chain<S>>, seed: &[u8], path: &[u32]) -> Result<(Statement, Proof)> {
+	let (shape, wit) = anchor_witness::<S>(seed, path, false)?;
+	if shape.normal != 0 {
+		bail!("the last index of the path must be hardened");
+	}
+	prove_shape(s, shape, &wit)
+}
+
+/// Prove from the parent of the anchor and the indices `anchor ‖ suffix`.
+pub fn prove_from_parent(s: &Setup<Chain<S>>, parent: RefNode, indices: &[u32]) -> Result<(Statement, Proof)> {
+	let (shape, wit) = anchor_witness_from_parent(parent, indices, false);
+	if shape.normal != 0 {
+		bail!("the last index of the path must be hardened");
+	}
+	prove_shape(s, shape, &wit)
+}
+
+pub fn verify(s: &Setup<Chain<S>>, statement: &Statement, proof: &Proof) -> bool {
+	s.verify(statement, proof)
+}

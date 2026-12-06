@@ -1,0 +1,18 @@
+[package]
+name = "zkposp-binius64-gadgets"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Binius64 circuit gadgets shared by the ZKPoSP relations"
+
+[dependencies]
+binius-circuits.workspace = true
+binius-core.workspace = true
+binius-frontend.workspace = true
+num-bigint.workspace = true
+
+[dev-dependencies]
+curve25519-dalek.workspace = true
+hex.workspace = true
+rand.workspace = true
+zkposp-binius64-reference.workspace = true

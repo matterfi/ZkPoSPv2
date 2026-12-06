@@ -1,0 +1,4 @@
+[toolchain]
+channel = "risc0"
+components = ["rustfmt", "rust-src"]
+profile = "minimal"

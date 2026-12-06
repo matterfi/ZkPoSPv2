@@ -1,0 +1,144 @@
+MATTERFI SOURCE-AVAILABLE PERSONAL USE LICENSE
+Version 1.0
+
+This license is not an open-source license. It permits individuals to use the Licensed Work for their own purposes and permits anyone to evaluate it. Every other use requires separate authorization from MatterFi Inc.
+
+License Parameters
+
+Licensor:          MatterFi Inc., a Wyoming corporation, doing business as AmericanFortress
+Copyright:         Copyright © 2026 MatterFi Inc. All rights reserved.
+Licensed Work:     All content published by Licensor in the repository at https://github.com/matterfi/ZkPoSPv2, including each release, except any release or file that states that different terms apply, and excluding Third-Party Components and the MatterFi modifications to Binius64 identified in THIRD-PARTY-NOTICES
+Effective Date:    December 6, 2026
+Licensing Contact: jakub@matterfi.com
+
+1. ACCEPTANCE
+
+1.1 License Required. Subject to Section 8, you need a license under these terms to copy, download, compile, run or modify the Licensed Work. By doing any of those things, you accept these terms. Viewing the Licensed Work in a web browser does not by itself require a license or constitute acceptance.
+
+1.2 Who May Accept. Except as provided below, a natural person may accept these terms for Personal Use only on that person's own behalf. A natural person may accept these terms on behalf of an Organization only for Review Use, and by doing so represents that the person is authorized to bind that Organization. A natural person may also accept these terms for Personal Use on behalf of that person's Personal Holding Vehicle, and by doing so represents that the person is authorized to bind that Personal Holding Vehicle. No Organization receives any right under these terms except the right to Review Use and the rights of a Personal Holding Vehicle under Section 2.7.
+
+1.3 No Acceptance, No Rights. If you do not accept these terms, you have no license to the Licensed Work.
+
+2. DEFINITIONS
+
+2.1 "Commercial Use" means any use of the Licensed Work other than Permitted Use. Without limiting the foregoing, and except for Permitted Use, Commercial Use includes any use (a) by, for or on behalf of an Organization; (b) in, with or to support any product or service offered to others, whether or not for a fee; (c) that constitutes Operating for Others; (d) in connection with raising capital or issuing, promoting, marketing or selling any security or digital asset; or (e) to develop, improve or implement any product, service or technology, including through any AI-assisted process.
+
+2.2 "Licensed Patent Claims" means the claims of patents and patent applications, now or later owned or licensable by Licensor, that would necessarily be infringed by Permitted Use of the Licensed Work as provided by Licensor. A modification of the Licensed Work does not bring any additional claim within this definition.
+
+2.3 "Machine Learning Use" means using all or any part of the Licensed Work, or any modification, translation or adaptation of it, (a) to train, fine-tune, evaluate, align or otherwise develop or improve any artificial intelligence or machine learning model or system, or as retrieval or reference data for one; (b) to create any dataset, corpus or synthetic data intended for any such purpose; (c) to use any artificial intelligence or machine learning system to translate, port, rewrite or reproduce the Licensed Work or its code in another form; or (d) to submit it to any third-party service that uses, or is permitted to use, it for any of the foregoing. Machine Learning Use does not include (i) the making of copies under Section 3.3(a), which does not permit any other use of those copies; or (ii) use of a software tool or service solely to assist your own Permitted Use, other than to translate, port or rewrite the Licensed Work, under terms that prohibit the provider from retaining or using the Licensed Work for any purpose described in clauses (a) through (c).
+
+2.4 "Operating for Others" means running, hosting, providing access to, distributing or integrating the Licensed Work, or any part or adaptation of it, so that it generates or verifies proofs, derives or certifies keys, signs or authorizes transactions, or performs any other function for or on behalf of any person other than you or your Personal Holding Vehicle. Operating for Others includes doing so as or within a wallet, custody service, exchange, node, validator, client, protocol, network, blockchain, smart contract, decentralized autonomous organization, application programming interface or hosted service, whether or not for a fee and whether or not the operator is organized for profit. Verifying a proof received from a counterparty to your own transaction, or transmitting Outputs under Section 3.5, is not Operating for Others.
+
+2.5 "Organization" means any corporation, limited liability company, partnership, trust, association, foundation, decentralized autonomous organization, academic or research institution, government body or other entity, any group of persons acting in concert, and any entity that controls, is controlled by or is under common control with any of them.
+
+2.6 "Permitted Use" means Personal Use and Review Use.
+
+2.7 "Personal Use" means use by a natural person solely for that person's own (a) study, testing and experimentation, including modifying the Licensed Work under Section 3.2 and incorporating it into the person's own private wallet software; or (b) derivation and certification of keys, generation and verification of proofs and authorization of transactions, in each case with respect to keys, wallets and digital assets that the person owns and controls for the person's own account or that the person's Personal Holding Vehicle owns, including verification of proofs received from counterparties to the person's own transactions and the person's own purchases and sales of those digital assets. Personal Use is not Commercial Use merely because those digital assets have value or are held for investment, or because a counterparty to the person's own transaction incidentally benefits. Holding, managing or transacting digital assets for or on behalf of any other person, other than the person's Personal Holding Vehicle, is not Personal Use. A "Personal Holding Vehicle" is (a) a revocable trust of which the person, alone or with the person's spouse, is the sole grantor or grantors and, during their respective lifetimes, the sole current beneficiary or beneficiaries, or (b) an entity wholly owned by the person, alone or with the person's spouse, in each case that holds digital assets solely for the beneficial account of the person or the person and the person's spouse, does not hold or manage assets of any other person and does not use the Licensed Work in an operating business. Use by a Personal Holding Vehicle that would be Personal Use if made by the person is Personal Use. For purposes of this Section 2.7 and Section 2.4, the person, the person's Personal Holding Vehicle and, for a Personal Holding Vehicle held jointly with the person's spouse, that spouse are treated as the same person, and digital assets that the Personal Holding Vehicle owns are treated as owned by the person, solely for activities that would otherwise be Personal Use.
+
+2.8 "Review Use" means examining, compiling, running, reproducing, testing, benchmarking and analyzing the security of the Licensed Work for the purpose of independently evaluating it, and publishing the results, findings, critiques and vulnerability reports arising from that work. Review Use includes modifying the Licensed Work under Section 3.2 to test or demonstrate improvements, and preparing vulnerability reports and suggested fixes for submission to Licensor. Review Use does not include developing, improving or implementing any product, service or technology for use outside Permitted Use, Operating for Others or Machine Learning Use.
+
+2.9 "Third-Party Components" means software or other material included with or required by the Licensed Work that is licensed by a third party, whether or not identified in the THIRD-PARTY-NOTICES file accompanying the Licensed Work.
+
+2.10 "You" means the natural person that accepts these terms, or the Organization for which a natural person accepts them for Review Use or the Personal Holding Vehicle for which a natural person accepts them.
+
+3. COPYRIGHT LICENSE
+
+3.1 Grant. Subject to these terms, Licensor grants you a worldwide, nonexclusive, nontransferable, nonsublicensable, royalty-free license to reproduce, compile, run and modify the Licensed Work, solely for Permitted Use.
+
+3.2 Modifications. You may modify the Licensed Work only to the extent reasonably necessary for your own Permitted Use. Your modifications remain subject to these terms.
+
+3.3 No Distribution. You may not distribute, publish, sell, lease, sublicense, host or otherwise make available the Licensed Work or any modification of it, except:
+
+    (a) copies created through the ordinary functions of the platform on which Licensor hosts the Licensed Work, to the extent that platform's terms of service permit, which remain subject to these terms, give the recipient no additional rights and do not by themselves authorize anyone to run or deploy the Licensed Work; and
+
+    (b) excerpts reasonably necessary to report the results of Review Use, with attribution to Licensor.
+
+3.4 Notices. You must keep intact all copyright, patent, license and attribution notices in the Licensed Work.
+
+3.5 Outputs. You may transmit proofs, certificates, signatures and other data generated by your Permitted Use ("Outputs") to counterparties and compatible systems in connection with your own transactions, and may publish Outputs as part of the results of Review Use. Receiving, transmitting or verifying Outputs gives no person any license to the Licensed Work or under the Licensed Patent Claims, and does not authorize Operating for Others.
+
+4. PATENT LICENSE
+
+4.1 Grant. Subject to these terms, Licensor grants you a worldwide, nonexclusive, nontransferable, nonsublicensable, royalty-free license under the Licensed Patent Claims to make and use the Licensed Work, and modifications of it made under Section 3.2 that are derived from and substantially incorporate the Licensed Work, solely for Permitted Use. This license extends to Licensed Patent Claims that issue after the Effective Date, but does not enlarge Permitted Use.
+
+4.2 Limits. The patent license does not extend to (a) any implementation of the methods described in the Licensed Work or in any related publication that is not the Licensed Work or a modification described in Section 4.1; (b) Commercial Use; (c) Operating for Others; or (d) Machine Learning Use.
+
+4.3 Patent Defense. If you or any Organization for which you act makes a written claim or brings a proceeding alleging that the Licensed Work, or any implementation by Licensor of the methods it embodies, infringes a patent, your patent license under this Section 4 ends immediately.
+
+5. PROHIBITED USES
+
+5.1 Subject to Section 8, and except as Licensor expressly authorizes under Section 6.2, you may not:
+
+    (a) make any Commercial Use;
+
+    (b) engage in Operating for Others;
+
+    (c) engage in Machine Learning Use;
+
+    (d) use the Licensed Work, or any modification, translation or adaptation of it, to create, distribute or operate a substitute implementation for anyone other than yourself;
+
+    (e) circumvent any license key, metering, authorization or other technical measure Licensor uses to administer Commercial Use;
+
+    (f) misrepresent the origin of the Licensed Work or represent that Licensor endorses you or your use; or
+
+    (g) use the Licensed Work in violation of applicable law, including export control and sanctions laws.
+
+6. COMMERCIAL USE
+
+6.1 No Commercial Rights. These terms grant no right to make Commercial Use or to engage in Operating for Others.
+
+6.2 Separate Authorization. Commercial Use, Operating for Others, Machine Learning Use and any other activity these terms restrict are available only under a separate authorization from Licensor, which Licensor may grant by signed agreement, by electronic acceptance of published terms, by registration or by any other mechanism Licensor establishes, on terms that may include usage-based fees. Licensor has no obligation to grant any authorization. Requests should be directed to the Licensing Contact.
+
+6.3 Unauthorized Use. Any Commercial Use or Operating for Others without an authorization under Section 6.2 is unlicensed from its inception. Subject to applicable law, and in addition to any other remedy, Licensor may require payment for that use at Licensor's then-published rates for comparable authorized use or, if none are then published, a reasonable royalty, without duplicative recovery. Payment does not authorize the use, past or future, and does not limit Licensor's right to require that the use stop.
+
+7. RESERVATION OF RIGHTS
+
+7.1 Rights Reserved. Licensor reserves all rights not expressly granted in these terms, including all rights in its patents and patent applications, in any research paper or specification describing the Licensed Work and in any other technology of Licensor. These terms grant no right in any technology of Licensor's affiliates.
+
+7.2 No Implied License. To the maximum extent permitted by law, publication of the Licensed Work, or of any paper, specification, test vector or other material describing it, does not grant any license, by implication, estoppel or otherwise, beyond the rights expressly granted in these terms.
+
+7.3 Trademarks. These terms grant no right to use the names, logos or trademarks of Licensor or its affiliates, including MATTERFI, AMERICANFORTRESS and FORTRESSNAMES, except to identify Licensor accurately as the source of the Licensed Work.
+
+7.4 Later Versions. Licensor may release later versions of the Licensed Work under different terms. Those terms do not change the terms that apply to a version you have already received.
+
+7.5 Contributions. Licensor does not accept contributions to the Licensed Work. If you nonetheless submit code, patches, vulnerability reports, suggestions or other feedback, you represent that you have the right to do so, and you grant Licensor a perpetual, irrevocable, worldwide, royalty-free, transferable license, with the right to sublicense, to use it for any purpose, and you agree not to assert any patent or other right against Licensor, its successors or its licensees with respect to it. This Section does not limit your right to publish your own findings as Review Use.
+
+8. FAIR USE AND NONWAIVABLE RIGHTS
+
+8.1 Nothing in these terms limits any right, including fair use, to the extent applicable law does not permit that right to be limited by contract, including any nonwaivable right to reverse engineer for interoperability or to conduct good-faith security research. Your obligations under Section 5.1 are contractual covenants that apply whether or not the conduct concerned would infringe Licensor's copyright.
+
+9. TERMINATION
+
+9.1 Notice and Cure. If Licensor notifies you in writing of a violation of these terms, your licenses continue only if, within 30 days after receiving the notice, you stop the violation and take reasonable steps to remedy any past violation. Otherwise, your licenses end at the end of that period. Curing a violation preserves your licenses going forward but does not license the conduct that constituted the violation.
+
+9.2 No Cure. Your licenses end immediately, without any cure period, if you knowingly make Commercial Use, knowingly engage in Operating for Others or knowingly engage in Machine Learning Use, or if you commit a further violation after receiving a notice of violation under Section 9.1.
+
+9.3 Effect. When your licenses end, you must stop using the Licensed Work and delete all copies in your possession or control, except copies you are required by law to retain and copies in routine backups that are not readily accessible, none of which you may use.
+
+9.4 Survival. Sections 2, 5, 6, 7, 8, 9.3, 9.4, 10, 11 and 12 survive the end of your licenses.
+
+10. DISCLAIMER AND LIMITATION OF LIABILITY
+
+10.1 Experimental Software. The Licensed Work is experimental research software. It is not represented as production-ready and has not been independently audited or certified as secure or suitable for protecting digital assets. Existing blockchains generally do not verify the proofs it produces, and the Licensed Work does not by itself make any digital asset resistant to quantum or other attacks. Its security rests on assumptions that are not fully established, as described in the accompanying research paper. Do not rely on the Licensed Work to safeguard digital assets. Use of the Licensed Work may result in the loss of digital assets. You are solely responsible for safeguarding your keys and digital assets.
+
+10.2 Disclaimer. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSED WORK IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE OR NONINFRINGEMENT, AND ANY WARRANTY THAT THE LICENSED WORK IS CORRECT, ERROR-FREE OR SECURE AGAINST CLASSICAL, QUANTUM OR AI-ASSISTED ATTACKS.
+
+10.3 Limitation of Liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR AND ITS AFFILIATES WILL NOT BE LIABLE TO YOU FOR ANY DAMAGES OF ANY KIND ARISING OUT OF OR RELATING TO THESE TERMS OR THE LICENSED WORK, INCLUDING ANY LOSS OF DIGITAL ASSETS, KEYS, DATA OR PROFITS, AND ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THEIR POSSIBILITY. IF ANY LIABILITY CANNOT BE EXCLUDED UNDER APPLICABLE LAW, IT IS LIMITED IN THE AGGREGATE TO US$100.
+
+11. COMPLIANCE
+
+11.1 You represent that you are not, and are not acting for, any person that is the subject of sanctions administered by the United States, the United Nations, the European Union or the United Kingdom, or located in a jurisdiction subject to comprehensive sanctions. You are responsible for complying with all export control, sanctions and other laws that apply to your use of the Licensed Work.
+
+12. GENERAL
+
+12.1 Governing Law and Venue. These terms are governed by the laws of the State of Wyoming, without regard to its conflict-of-laws rules. The state courts located in Sheridan County, Wyoming and the United States District Court for the District of Wyoming have exclusive jurisdiction over any dispute arising out of or relating to these terms or the Licensed Work, and you consent to their personal jurisdiction. Licensor may seek injunctive or other equitable relief in any court of competent jurisdiction. This Section does not deprive you of any protection or forum that applicable consumer protection law does not permit to be waived.
+
+12.2 Assignment. You may not assign or transfer these terms or any license under them. Licensor may assign these terms.
+
+12.3 Severability. If any provision of these terms is held unenforceable, it will be enforced to the maximum extent permissible and the remaining provisions will remain in effect.
+
+12.4 No Waiver. Licensor's failure to enforce any provision is not a waiver of its right to do so later.
+
+12.5 Entire Agreement. These terms are the entire agreement between you and Licensor regarding the Licensed Work, except that any authorization you obtain under Section 6.2 controls to the extent of any conflict.
+
+12.6 Notices. Notices to Licensor must be sent to the Licensing Contact. Licensor may give notice to you by any address you have provided or by any method reasonably calculated to reach you.
