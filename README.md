@@ -21,7 +21,7 @@ ZKPoSP is described in the paper *ZKPoSP: Post-Quantum Zero-Knowledge Proofs for
 The two implementations are independent Cargo workspaces with different toolchains, and `rust-toolchain.toml` is read from the working directory, so every command runs inside `binius64/` or `risc0/`, not from the root of the repository.
 
 - **Binius64**: Rust 1.98.1, installed by `rustup` from `binius64/rust-toolchain.toml`. `./run_all_tests.sh` runs the correctness tests and `./run_all_performance_tests.sh` the performance tests; see `binius64/README.md`.
-- **RISC Zero**: the RISC Zero toolchain (`rzup`) for `risc0-zkvm` 3.1.0; `cargo build --release` and `cargo test --release`, with the real proofs and the benchmark program described in `risc0/README.md` and the installation in `risc0/SETUP.md`.
+- **RISC Zero**: the RISC Zero toolchain (`rzup`) for `risc0-zkvm` 3.2.0; `cargo build --release` and `cargo test --release`, with the real proofs and the benchmark program described in `risc0/README.md` and the installation in `risc0/SETUP.md`.
 
 ## Results
 

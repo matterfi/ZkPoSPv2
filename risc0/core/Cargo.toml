@@ -20,7 +20,7 @@ curve25519-dalek = { version = "4",       default-features = false, features = [
 
 # In the guest, SHA-256 uses the RISC Zero precompile.
 [target.'cfg(target_os = "zkvm")'.dependencies]
-risc0-zkvm = { version = "=3.1.0", default-features = false, features = ["std"] }
+risc0-zkvm = { version = "=3.2.0", default-features = false, features = ["std"] }
 
 [dev-dependencies]
 hex = "0.4"
