@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- RISC Zero implementation: `risc0-zkvm` 3.1.0 to 3.2.0 and `risc0-build` 3.0.7 to 3.0.8. RISC Zero 3.2.0 fixes
+  soundness bugs of 3.1.0 in the rv32im circuit (range of the paging index) and in the recursion circuit
+  (unconstrained write address). Both circuits are used by the succinct receipts of this implementation.
+  Provers and verifiers must both be updated. Receipts made with 3.1.0 are rejected by 3.2.0 and must be
+  generated again. The relations and the Binius64 implementation are unchanged.
+
 ## v2.0.0 (2026-12-06)
 
 First source-available release.

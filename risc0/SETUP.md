@@ -25,15 +25,15 @@ manager (`rzup`) plus the exact `risc0-zkvm` version the project is pinned to.
 
 | Component | Version required | Where it's pinned |
 |---|---|---|
-| `risc0-zkvm` | **3.1.0** (exact, `=` pin) | `host/Cargo.toml`, `methods/Cargo.toml`, `methods/guest/Cargo.toml` |
-| `risc0-build` | **3.0.7** (exact, `=` pin) | `methods/Cargo.toml` |
+| `risc0-zkvm` | **3.2.0** (exact, `=` pin) | `core/Cargo.toml`, `host/Cargo.toml`, `methods/Cargo.toml`, `methods/guest/Cargo.toml` |
+| `risc0-build` | **3.0.8** (exact, `=` pin) | `methods/Cargo.toml` |
 | Rust edition | 2021 | all `Cargo.toml` |
 | `rust-toolchain.toml` channel | `risc0` (a rustup toolchain name registered by `rzup`, not `stable`/`nightly`) | root `rust-toolchain.toml` |
 | `k256` | `=0.13.3`, patched from RISC Zero's fork (`k256/v0.13.3-risczero.1`) | `core/Cargo.toml`, `methods/guest/Cargo.toml`; root and guest `[patch.crates-io]` |
 | `crypto-bigint` | patched from RISC Zero's fork (`v0.5.5-risczero.0`) | root and guest `[patch.crates-io]` |
 | `curve25519-dalek` | `4.x`, patched from RISC Zero's fork (`curve25519-4.1.3-risczero.0`) | `core/Cargo.toml`; root and guest `[patch.crates-io]` |
 
-Because `risc0-zkvm = "=3.1.0"` is an *exact* pin, the RISC Zero toolchain
+Because `risc0-zkvm = "=3.2.0"` is an *exact* pin, the RISC Zero toolchain
 installed by `rzup` must match it, or the build will fail.
 
 ---
@@ -71,12 +71,12 @@ rzup --version
 
 ### 3.5 Install the pinned RISC Zero toolchain and `cargo-risczero`
 ```bash
-rzup install cargo-risczero 3.1.0
+rzup install cargo-risczero 3.2.0
 rzup install rust
 ```
 Verify:
 ```bash
-cargo risczero --version        # should report 3.1.0
+cargo risczero --version        # should report 3.2.0
 rustup toolchain list            # should list a "risc0" toolchain
 ```
 

@@ -123,7 +123,7 @@ curve25519-dalek are in `methods/guest/Cargo.toml`, and every guest uses them.
 
 ## Lock files
 
-The risc0 crates are pinned to `risc0-zkvm =3.1.0` and `risc0-build =3.0.7`.
+The risc0 crates are pinned to `risc0-zkvm =3.2.0` and `risc0-build =3.0.8`.
 `Cargo.lock` and `methods/guest/Cargo.lock` are committed, so that the host
 and the guests (and so the image IDs) are built from the same dependency
 versions.
